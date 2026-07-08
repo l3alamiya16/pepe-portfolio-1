@@ -1,0 +1,38 @@
+body {
+    
+    background-image: url(https://images.unsplash.com/photo-1504674900247-0877df9cc836?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 100vh;
+    margin: 0;
+   
+}
+
+#line {
+    border: 5px black solid;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    width: 100vw;
+    margin-left: 0px;
+}
+
+#line2 {
+    border: 5px black solid;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+div {
+    text-align: left;
+    color: rgb(77, 74, 74);
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin: 20px auto;
+    margin-left: 20px;
+    margin-right: 20px;
+    border: 5px rgb(255, 0, 0);
+    border-radius: 15px;
+    background-color: rgba(238, 86, 86, 0.8);
+    padding: 20px;
+}
